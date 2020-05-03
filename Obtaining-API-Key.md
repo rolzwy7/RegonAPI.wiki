@@ -1,1 +1,1 @@
-Key can be obtained after following instructions under "Rejestracja" section https://api.stat.gov.pl/Home/RegonApi
+Key can be obtained after following instructions under "Registration" section https://api.stat.gov.pl/Home/RegonApi?lang=en
